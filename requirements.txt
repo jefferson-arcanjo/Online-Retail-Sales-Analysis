@@ -6,3 +6,4 @@ plotly
 ipywidgets
 openpyxl
 jupyter
+squarify==0.4.5
