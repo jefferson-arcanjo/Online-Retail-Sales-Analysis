@@ -2,8 +2,7 @@ pandas
 numpy
 matplotlib
 seaborn
+openpyxl
+squarify
 plotly
 ipywidgets
-openpyxl
-jupyter
-squarify==0.4.5
